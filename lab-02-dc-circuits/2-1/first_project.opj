@@ -76,6 +76,6 @@
         (Scroll "0 0")
         (Zoom "200")
         (Occurrence "/"))
-      (Path "C:\USERS\ERFAN\ORCAD\FIRST_PROJECT.DSN")
+      (Path ".\FIRST_PROJECT.DSN")
       (Schematic "SCHEMATIC1")
       (Page "PAGE1"))))

@@ -50,6 +50,6 @@
         (Scroll "0 0")
         (Zoom "100")
         (Occurrence "/"))
-      (Path "C:\USERS\ERFAN\ORCAD\3-6\3-6.dsn")
+      (Path ".\3-6.dsn")
       (Schematic "SCHEMATIC1")
       (Page "PAGE1"))))
