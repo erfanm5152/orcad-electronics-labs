@@ -7,3 +7,9 @@ Open the corresponding `.opj` and create a Bias Point or Time Domain profile in 
 | DC operating point | Transient example |
 | --- | --- |
 | ![The equivalent circuit and its approximately 19.51 mA simulated bias current](dc-equivalent.png) | ![Transient current trace from the equivalent circuit](transient-response.png) |
+
+## Problem and solution
+
+Find a compact model that reproduces the voltage and current seen at the load terminals. Use the open-circuit voltage as the Thevenin source. Determine the equivalent resistance with independent sources suppressed, or from the ratio of the open-circuit voltage to the short-circuit current. The Norton form uses that equivalent resistance in parallel with a current source of `Vth/Rth`.
+
+Open the [3-1](3-1/3-1.opj), [3-2](3-2/3-2.opj), [3-4](3-4/3-4.opj) and [3-6](3-6/3-6.opj) schematics to compare the archived configurations. For the DC comparison, place a current marker at the common load and compare its bias current. For the transient comparison, use the same load, initial assumptions and time axis when comparing the waveform. The two report images above show the measurements retained from the original submission.
